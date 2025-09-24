@@ -2,7 +2,7 @@ import requests
 import os
 
 HUGGING_FACE_API_URL = "https://api-inference.huggingface.co/models/facebook/bart-large-mnli"
-HF_TOKEN = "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"  # TODO: Replace with your actual Hugging Face token for testing
+ # TODO: Replace with your actual Hugging Face token for testing
 
 def analyze_subjective_answer(student_answer: str, grading_rules: str):
     headers = {"Authorization": f"Bearer {HF_TOKEN}"}
